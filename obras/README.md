@@ -1,6 +1,6 @@
 # Obras de S-BIBLE
 
-Los archivos de estas carpetas se descargan en la aplicación con **Configuración → Cargar obras de GitHub**.
+Los archivos de estas carpetas se descargan en la aplicación con **Configuración → Cargar archivos de S-B**.
 
 - [Biblias](biblias)
 - [Diccionarios](diccionarios)
